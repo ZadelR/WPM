@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WPM typing test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Typing test</h1>
+      <div id="durations">
+        <button data-s="15">15 s</button>
+        <button data-s="30" class="on">30 s</button>
+        <button data-s="60">60 s</button>
+      </div>
+    </header>
+    <p id="stats"><span><b id="time">30</b> seconds</span><span><b id="wpm">0</b> WPM</span><span><b id="acc">100</b>% accuracy</span></p>
+    <label id="sheet">
+      <span id="text"></span>
+      <textarea id="input" aria-label="Type the text shown" autocomplete="off" autocapitalize="off" spellcheck="false" autofocus></textarea>
+    </label>
+    <p id="message" aria-live="polite">Start typing to begin.</p>
+    <button id="restart">Restart (Esc)</button>
+    <h2>Recent results</h2>
+    <ol id="history"></ol>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
